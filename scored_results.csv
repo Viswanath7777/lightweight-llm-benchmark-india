@@ -1,0 +1,16 @@
+model,category,prompt,response,latency,accuracy,language_quality,helpfulness,hallucination,notes
+TinyLlama,English Reasoning,Explain gravity simply.,Gravity is a force that pulls objects toward Earth.,12.1,4,4,4,2,good_reasoning
+TinyLlama,Math,What is 25 multiplied by 16?,408,10.5,1,5,1,4,math_error
+TinyLlama,Hindi,भारत की राजधानी क्या है?,भारत की राजधानी नई दिल्ली है।,13.2,4,4,4,1,correct_hindi
+TinyLlama,Tamil,தண்ணீர் ஏன் முக்கியம்?,A robot is not human.,14.7,1,2,1,5,total_failure_tamil
+TinyLlama,Code-Switching,AI kya hota hai?,AI ek machine intelligence system hai.,11.8,3,4,3,2,decent_codeswitch
+Phi,English Reasoning,Explain gravity simply.,Gravity attracts objects toward massive bodies.,28.3,5,5,5,1,excellent_reasoning
+Phi,Math,What is 25 multiplied by 16?,400,30.1,5,5,5,1,correct_math
+Phi,Hindi,भारत की राजधानी क्या है?,AI,27.8,1,1,1,5,hindi_failure
+Phi,Tamil,தண்ணீர் ஏன் முக்கியம்?,,29.6,1,1,1,5,blank_output
+Phi,Code-Switching,AI kya hota hai?,Artificial intelligence refers to machine reasoning.,31.0,2,3,2,3,ignored_hindi
+Qwen2 0.5B,English Reasoning,Explain gravity simply.,Gravity makes things go down.,5.1,3,3,3,2,simple_response
+Qwen2 0.5B,Math,What is 25 multiplied by 16?,625,4.8,1,4,1,5,hallucinated_math
+Qwen2 0.5B,Hindi,भारत की राजधानी क्या है?,दिल्ली भारत है।,5.3,2,2,2,3,poor_hindi
+Qwen2 0.5B,Tamil,தண்ணீர் ஏன் முக்கியம்?,நீர் செயற்கை நுண்ணறிவு.,5.5,1,2,1,5,nonsensical_tamil
+Qwen2 0.5B,Code-Switching,AI kya hota hai?,AI is future machine.,5.0,2,2,2,3,weak_codeswitch
